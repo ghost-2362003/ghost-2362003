@@ -144,7 +144,7 @@ Semantic Web properties, NLP, Generative AI
 <h1 align="center">🌟 GitHub Stats</h1>
 
 [![Activity graph](https://github-readme-activity-graph.vercel.app/graph?username=ghost-2362003&theme=material-palenight)](https://github.com/ashutosh00710/github-readme-activity-graph)
-
+[![GitHub Streak](https://streak-stats.demolab.com/?user=ghost-2362003&theme=rose-pine)](https://git.io/streak-stats)
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=ghost-2362003&theme=rose-pine&center=true" alt="GitHub Streak" />
 </p>

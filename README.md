@@ -34,7 +34,7 @@
 <summary>🛠️ <strong>Currently Working On</strong></summary>
 <br>
 <img src="https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif" width="250"/><br>
-None for now
+negative exponential transformed Burr III distribution 
 </details>
 
 ---

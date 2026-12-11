@@ -140,15 +140,3 @@ Semantic Web properties, NLP, Generative AI
 ![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white)
 ![Arduino IDE](https://img.shields.io/badge/Arduino_IDE-00979D?style=for-the-badge&logo=arduino&logoColor=white)
 <br><br>
-
-<h1 align="center">🌟 GitHub Stats</h1>
-
-[![Activity graph](https://github-readme-activity-graph.vercel.app/graph?username=ghost-2362003&theme=material-palenight)](https://github.com/ashutosh00710/github-readme-activity-graph)
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ghost-2362003&show_icons=true&theme=material-palenight" width="48%"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ghost-2362003&layout=compact&theme=material-palenight" width="48%"/>
-</p>
-
-[![An image of @ghost2362003's Holopin badges, which is a link to view their full Holopin profile](https://holopin.me/ghost2362003)](https://holopin.io/@ghost2362003)
-![GitHub Profile Trophy Demo](https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif)
